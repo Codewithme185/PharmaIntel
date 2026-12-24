@@ -1,0 +1,6 @@
+check,status,observation_count,details
+Official financial observations,PASS,10,10 sourced company-year rows; no duplicate keys
+Source provenance and unit normalization,PASS,10,"Every row has a registered source, positive physical page, and reconciled INR-crore normalization"
+EBITDA comparability,LIMITATION,0,EBITDA is left missing in the comparable audited dataset because company definitions/bases were not standardized.
+Licensed databases,NOT AVAILABLE,0,"No Capital IQ, LSEG Workspace, Factiva, or D&B license/export was provided or used."
+Yahoo revenue and parent net-income cross-check,PASS,10,FY2024-25 Yahoo revenue and parent net-income fields compared to the latest official company comparatives; Dr. Reddy's prior-report revenue discrepancy retained.

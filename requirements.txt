@@ -1,0 +1,13 @@
+numpy>=2.0
+pandas>=2.2
+openpyxl>=3.1
+matplotlib>=3.9
+seaborn>=0.13
+scipy>=1.14
+python-pptx>=1.0
+reportlab>=4.2
+streamlit>=1.40
+requests>=2.32
+yfinance>=0.2.50
+pytest>=8.3
+pypdf>=5.0

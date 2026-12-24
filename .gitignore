@@ -1,0 +1,35 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+.streamlit/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+*.log
+data/raw/*.zip
+data/raw/*.pdf
+data/raw/**/*.pdf
+data/raw/company_reports/
+data/raw/company_presentations/
+outputs/*.tmp
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+**/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/

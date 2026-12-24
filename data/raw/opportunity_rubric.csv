@@ -1,0 +1,6 @@
+segment,market_growth,regulatory_predictability,competitive_attractiveness,entry_feasibility,india_ecosystem_fit,evidence_note,source_ids
+Generics,3,3,2,4,4,"Large and established domestic/global generic base supports fit; price competition and crowded markets temper attractiveness.",IBEF_PHARMA;CDSCO_ACTS;CIPLA_FY26_AR;SUN_FY26_AR
+Complex generics,4,2,3,2,4,"Complexity can differentiate offerings but technical, regulatory, and capital execution requirements are higher.",IBEF_PHARMA;CDSCO_ACTS;DRR_FY26_AR;CIPLA_FY26_AR
+Specialty pharmaceuticals and biosimilars,4,3,3,1,3,"IBEF identifies biosimilars/biologics as segments; high development, evidence, and access requirements are assumptions to validate.",IBEF_PHARMA;CDSCO_ACTS;SUN_FY26_AR
+APIs,3,3,3,3,4,"IBEF reports scale in API supply and policy attention; pricing, input sourcing, and quality capability remain due-diligence needs.",IBEF_PHARMA;CDSCO_ACTS;DIVI_FY26_AR
+CDMO and custom synthesis,3,3,3,2,5,"Divi's disclosure evidences an established Indian custom-synthesis model; customer qualification and capacity utilization are key assumptions.",IBEF_PHARMA;DIVI_FY26_AR;DRR_FY26_AR

@@ -1,0 +1,6 @@
+company,period_label,prior_report_revenue_inr_crore,source_id,source_page,metric_definition,discrepancy_note
+Sun Pharma,FY2024-25,52578.44,SUN_FY25_AR,227,Consolidated revenue from operations,Matches FY2026 annual report comparative within reported precision
+Cipla,FY2024-25,27547.62,CIPLA_FY25_AR,347,Consolidated revenue from operations,Matches FY2026 annual report comparative within reported precision
+Dr. Reddy's Laboratories,FY2024-25,32643.9,DRR_FY25_AR,176,Consolidated revenue from operations,"Differs from FY2026 annual report comparative by INR 90.40 crore; the FY2026 report notes prior-period restatements where applicable, but a specific bridge was not identified"
+Lupin,FY2024-25,22707.9,LUPIN_FY25_AR,275,Consolidated revenue from operations,Matches FY2026 annual report comparative within reported precision
+Divi's Laboratories,FY2024-25,9360.0,DIVI_FY25_AR,61,Consolidated revenue from operations,Matches FY2026 annual report comparative within reported precision
